@@ -1,0 +1,19 @@
+title: 草稿
+single: 草稿
+plural: 草稿
+empty: 未找到草稿
+saved: 草稿已保存
+deleted: 草稿已删除
+allDeleted: 所有草稿已删除
+deleteError: 删除草稿时出错
+activeDraft: 这是草稿，记录尚未保存
+openRecord: 打开记录
+deleteDraft: 删除草稿
+saveAsNewDraft: 复制草稿
+applyDraft: 将草稿应用到记录
+viewRecord: 查看记录
+deleteAllDrafts: 删除所有草稿
+newestFirst: 最新的在前
+oldestFirst: 最旧的在前
+count_one: "{{count}} 个草稿"
+count_other: "{{count}} 个草稿"

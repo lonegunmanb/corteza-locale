@@ -1,261 +1,261 @@
-colorLabel: "{{count}} 種顏色\n"
+colorLabel: "{{count}} 种颜色\n"
 colorScheme:
-  label: 色彩主題
-  placeholder: 選擇色彩主題
-  pickAColor: 選擇顏色
+  label: 色彩主题
+  placeholder: 选择色彩主题
+  pickAColor: 选择颜色
   custom:
-    add: 新增色彩主題
-    edit: 編輯色彩主題
+    add: 新增色彩主题
+    edit: 编辑色彩主题
     modal:
       name:
-        label: "名稱\n"
+        label: "名称\n"
       colors:
         label: 色彩
 configure:
-  reportsLabel: 報告
+  reportsLabel: 报告
 general:
   label:
-    title: 標籤
+    title: 标签
     add: 新增
-    count: 計數
-    permissions: 權限
+    count: 计数
+    permissions: 权限
   value: 值
   placeholder:
-    name: 名稱（例：每月銷量）
-    handle: 特定識別碼（a 至 z、0 至 9、底線、破折號）
-    invalid-handle-characters: 長度必須至少為 2 個字元。只能包含字母、數字、底線和點。必須以字母或數字結尾
+    name: 名称（例：每月销量）
+    handle: 特定识别码（a 至 z、0 至 9、底线、破折号）
+    invalid-handle-characters: 长度必须至少为 2 个字元。只能包含字母、数字、底线和点。必须以字母或数字结尾
 edit:
   animation:
-    label: 動畫
-    enabled: 已啟用的動畫
+    label: 动画
+    enabled: 已启用的动画
   dimension:
-    calculateLabelCount: 計算可顯示的標籤數量
-    defaultValueFootnote: 將此值用於缺失的維度值
-    defaultValueLabel: 預設值
-    fieldLabel: 欄位*
-    fieldPlaceholder: 選擇維度欄位
+    calculateLabelCount: 计算可显示的标签数量
+    defaultValueFootnote: 将此值用于缺失的维度值
+    defaultValueLabel: 预设值
+    fieldLabel: 栏位*
+    fieldPlaceholder: 选择维度栏位
     function:
-      placeholder: 選擇維度調整工具（組大小）
-      none: 不分組
-      auto: 自動
+      placeholder: 选择维度调整工具（组大小）
+      none: 不分组
+      auto: 自动
       date: 日期
       label: 功能
       month: 月
       quarter: 季度
-      week: 週
+      week: 周
       year: 年
-    gaugeSteps: 步驟
-    label: 維度
-    skipMissingValues: 跳過缺失值
-    timeLabels: 時間標籤
+    gaugeSteps: 步骤
+    label: 维度
+    skipMissingValues: 跳过缺失值
+    timeLabels: 时间标签
     options:
-      label: 選項
+      label: 选项
     optionsPicker:
-      searchPlaceholder: 在此處輸入以在選定選項中搜尋
-      availableItems: 可用選項
-      selectAllItems: 全選
-      selectedItems: 已選定選項
-      unselectAllItems: 取消全選
-      noItemsFound: 未找到選項
+      searchPlaceholder: 在此处输入以在选定选项中搜寻
+      availableItems: 可用选项
+      selectAllItems: 全选
+      selectedItems: 已选定选项
+      unselectAllItems: 取消全选
+      noItemsFound: 未找到选项
     rotate:
-      label: 旋轉標籤
-      description: 標籤可以從負 90 度旋轉至 90 度。
+      label: 旋转标签
+      description: 标签可以从负 90 度旋转至 90 度。
   filter:
-    customize: 自訂篩選器
-    label: 篩選器
-    preset: 預設篩選器
-    footnote: 支援簡化的 SQL 條件語法 （當 ...）。會評估變數如 {{0}}, {{1}}, {{2}} 和 {{3}} （在可用時）
-    placeholder: 欄位 1 等於 1 且 欄位 2 等於 232
-    noFilter: 選擇篩選器
-    recordsCreatedLastMonth: 上個月建立的紀錄
-    recordsCreatedLastQuarter: 上個季度建立的紀錄
-    recordsCreatedLastYear: 去年建立的紀錄
-    recordsCreatedThisMonth: 這個月建立的紀錄
-    recordsCreatedThisQuarter: 這個季度建立的紀錄
-    recordsCreatedThisYear: 今年建立的紀錄
-  loadData: 載入資料
+    customize: 自订筛选器
+    label: 筛选器
+    preset: 预设筛选器
+    footnote: 支援简化的 SQL 条件语法 （当 ...）。会评估变数如 {{0}}, {{1}}, {{2}} 和 {{3}} （在可用时）
+    placeholder: 栏位 1 等于 1 且 栏位 2 等于 232
+    noFilter: 选择筛选器
+    recordsCreatedLastMonth: 上个月建立的纪录
+    recordsCreatedLastQuarter: 上个季度建立的纪录
+    recordsCreatedLastYear: 去年建立的纪录
+    recordsCreatedThisMonth: 这个月建立的纪录
+    recordsCreatedThisQuarter: 这个季度建立的纪录
+    recordsCreatedThisYear: 今年建立的纪录
+  loadData: 载入资料
   metric:
-    title: 指標
-    add: 新增指標
-    fieldLabel: 欄位*
-    fieldPlaceholder: 選擇指標欄位
-    fillArea: 填滿線下區域
-    fixTooltips: 永遠顯示標籤
+    title: 指标
+    add: 新增指标
+    fieldLabel: 栏位*
+    fieldPlaceholder: 选择指标栏位
+    fillArea: 填满线下区域
+    fixTooltips: 永远显示标签
     options:
-      label: 選項
+      label: 选项
     function:
       avg: 平均值
       label: 功能
       max: 最大
       min: 最小
-      placeholder: 選擇指標聚合函數
-      std: 標準差
-      sum: 總和
+      placeholder: 选择指标聚合函数
+      std: 标准差
+      sum: 总和
     fx:
-      description: n - 目前的資料集數值， m - 上一個資料集數值
-      label: 後處理函數
+      description: n - 目前的资料集数值， m - 上一个资料集数值
+      label: 后处理函数
     stack:
-      label: 堆疊
-      description: 數值相同的指標將會堆疊
+      label: 堆叠
+      description: 数值相同的指标将会堆叠
     lineStyle:
-      label: 線條樣式
-      default: 預設
+      label: 线条样式
+      default: 预设
       smooth: 平滑
-      step: 階梯
+      step: 阶梯
     angle:
       start: 起始角度
-      end: 結束角度
-    rose: 玫瑰圖
+      end: 结束角度
+    rose: 玫瑰图
     radar:
       shape:
-        label: 雷達形狀
-        polygon: 多邊形
-        circle: 圓形
+        label: 雷达形状
+        polygon: 多边形
+        circle: 圆形
     gaugeColor: 色彩
-    label: 指標
-    labelColor: 標籤色彩
-    labelLabel: 標籤
-    labelPlaceholder: 總計
+    label: 指标
+    labelColor: 标签色彩
+    labelLabel: 标签
+    labelPlaceholder: 总计
     symbol:
-      label: 符號
-      circle: 圓形
+      label: 符号
+      circle: 圆形
       triangle: 三角形
       diamond: 菱形
-      pin: 圖釘
-      arrow: 箭頭
+      pin: 图钉
+      arrow: 箭头
       rect: 矩形
-      roundRect: 圓角矩形
+      roundRect: 圆角矩形
     legend:
       bottom: "最下方\n"
-      left: 左側
-      positionPlaceholder: 圖例位置
-      right: 右側
+      left: 左侧
+      positionPlaceholder: 图例位置
+      right: 右侧
       top: 最上方
     lineTension:
       curvy: 大曲率
-      label: 線張力
+      label: 线张力
       medium: 中曲率
-      placeholder: 線張力
+      placeholder: 线张力
       slight: 小曲率
-      straight: 直線
+      straight: 直线
     output:
-      bar: 條
-      doughnut: 甜甜圈圖
-      label: 圖表類型*
-      line: 線
-      pie: 圓餅圖
-      scatter: 散佈圖
-      placeholder: 選擇輸出指標
-    relative: 顯示相對值
-    relativePrecision: '精確度：'
-    cumulative: 累積
+      bar: 条
+      doughnut: 甜甜圈图
+      label: 图表类型*
+      line: 线
+      pie: 圆饼图
+      scatter: 散布图
+      placeholder: 选择输出指标
+    relative: 显示相对值
+    relativePrecision: '精确度：'
+    cumulative: 累积
   module:
-    label: 模組*
-    placeholder: 選擇模組
-    title: 資料來源
-  title: 圖表建立器
-  unconfiguredReport: 未設置的報告
+    label: 模组*
+    placeholder: 选择模组
+    title: 资料来源
+  title: 图表建立器
+  unconfiguredReport: 未设置的报告
   yAxis:
-    axisOnRight: 將座標軸置於右側
-    axisScaleFromZero: 座標軸刻度始終從零開始
-    label: Y 軸
+    axisOnRight: 将座标轴置于右侧
+    axisScaleFromZero: 座标轴刻度始终从零开始
+    label: Y 轴
     options:
-      label: 選項
+      label: 选项
     rotate:
-      label: 旋轉標籤
-      description: 標籤可以從負 90 度旋轉至 90 度
-    labelLabel: 軸標籤
+      label: 旋转标签
+      description: 标签可以从负 90 度旋转至 90 度
+    labelLabel: 轴标签
     labelPosition:
-      label: 標籤位置
+      label: 标签位置
       top: 起始
       center: 中心
-      bottom: 結尾
+      bottom: 结尾
     horizontal:
       label: 水平
-    logarithmicScale: 對數刻度
+    logarithmicScale: 对数刻度
     maxLabel: 最大值
     maxPlaceholder: 最大值
     minLabel: 最小值
     minPlaceholder: 最小值
   additionalConfig:
     legend:
-      label: 圖例
-      show: 顯示圖例
+      label: 图例
+      show: 显示图例
       orientation:
         label: 方向
         horizontal: 水平
         vertical: 垂直
       align:
-        label: 對齊
-        left: 左側
-        right: 右側
+        label: 对齐
+        left: 左侧
+        right: 右侧
         center: 中心
-      scrollable: 可捲動
+      scrollable: 可卷动
       position:
-        customize: 預設位置
+        customize: 预设位置
         top: 最上方
-        right: 右側
+        right: 右侧
         bottom: "最下方\n"
-        left: 左側
-      valueRange: 數值可以設定為像素 20 或百分比 20%
+        left: 左侧
+      valueRange: 数值可以设定为像素 20 或百分比 20%
       options:
-        label: 選項
+        label: 选项
     tooltip:
       label: 工具提示
-      labelNextToChart: 在圖表旁邊顯示標籤
+      labelNextToChart: 在图表旁边显示标签
       formatting:
-        label: 自訂格式
-        description: '{a} - 指標標籤，{b} - 維度值， {c} - 指標值， {d} - 指標值百分比'
+        label: 自订格式
+        description: '{a} - 指标标签，{b} - 维度值， {c} - 指标值， {d} - 指标值百分比'
         placeholder: '{a}<br />{b}：{c} （{d}%）'
-        disclaimer: 在格式化欄位中新增數值將會禁用數字格式、前綴和後綴，反之亦然
+        disclaimer: 在格式化栏位中新增数值将会禁用数字格式、前缀和后缀，反之亦然
     offset:
-      label: 間距
-      default: 預設間距
+      label: 间距
+      default: 预设间距
       position:
         top: 最上方
-        right: 右側
+        right: 右侧
         bottom: "最下方\n"
-        left: 左側
-      valueRange: 數值可以設定為像素 20 或百分比 20%
+        left: 左侧
+      valueRange: 数值可以设定为像素 20 或百分比 20%
   toolbox:
     label: 工具
     saveAsImage:
-      label: 顯示「儲存為圖片」按鈕
+      label: 显示「储存为图片」按钮
     timeline:
-      label: 時間線
+      label: 时间线
       options:
-        none: 無
-        x: X 軸
-        y: Y 軸
-        xy: 兩者
+        none: 无
+        x: X 轴
+        y: Y 轴
+        xy: 两者
   formatting:
     format:
       label: 格式
       placeholder: '0.00'
     prefix:
-      label: 前綴
+      label: 前缀
       placeholder: '#'
     suffix:
-      label: 後綴
+      label: 后缀
       placeholder: '$'
     presetFormats:
       label: 格式
       options:
-        custom: 自訂
-        accounting: 會計編號
+        custom: 自订
+        accounting: 会计编号
       description:
-        accounting: 負數將轉換為正數並以括號括住，而數值 0 則以破折號取代
-import: '匯入圖表：'
-newLabel: '建立新圖表：'
-name: 圖表名稱*
-handle: 代號
-generalSettings: 一般設定
+        accounting: 负数将转换为正数并以括号括住，而数值 0 则以破折号取代
+import: '汇入图表：'
+newLabel: '建立新图表：'
+name: 图表名称*
+handle: 代号
+generalSettings: 一般设定
 notification:
-  loadFailed: 無法載入圖表
-  saveFailed: "無法儲存此圖表\n"
-  saved: 圖表已儲存
-  deleteFailed: "無法刪除此圖表\n"
-  deleted: 圖表已刪除
-searchPlaceholder: 在此 namespace 搜尋圖表
-title: 圖表清單
-undefined: 未定義
+  loadFailed: 无法载入图表
+  saveFailed: "无法储存此图表\n"
+  saved: 图表已储存
+  deleteFailed: "无法删除此图表\n"
+  deleted: 图表已删除
+searchPlaceholder: 在此 namespace 搜寻图表
+title: 图表清单
+undefined: 未定义
