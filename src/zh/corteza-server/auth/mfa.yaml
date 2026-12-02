@@ -1,5 +1,5 @@
 template:
-  title: 多因素身份验证
+  title: 多因素认证
   email:
     instructions: 请查看您的收件箱并输入验证码
     code: 验证码

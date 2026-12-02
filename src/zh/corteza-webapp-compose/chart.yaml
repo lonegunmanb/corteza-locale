@@ -4,7 +4,7 @@ colorScheme:
   placeholder: 选择色彩主题
   pickAColor: 选择颜色
   custom:
-    add: 新增色彩主题
+    add: 添加色彩主题
     edit: 编辑色彩主题
     modal:
       name:
@@ -16,14 +16,14 @@ configure:
 general:
   label:
     title: 标签
-    add: 新增
+    add: 添加
     count: 计数
     permissions: 权限
   value: 值
   placeholder:
     name: 名称（例：每月销量）
     handle: 特定识别码（a 至 z、0 至 9、底线、破折号）
-    invalid-handle-characters: 长度必须至少为 2 个字元。只能包含字母、数字、底线和点。必须以字母或数字结尾
+    invalid-handle-characters: 长度必须至少为 2 个字符。只能包含字母、数字、底线和点。必须以字母或数字结尾
 edit:
   animation:
     label: 动画
@@ -31,9 +31,9 @@ edit:
   dimension:
     calculateLabelCount: 计算可显示的标签数量
     defaultValueFootnote: 将此值用于缺失的维度值
-    defaultValueLabel: 预设值
-    fieldLabel: 栏位*
-    fieldPlaceholder: 选择维度栏位
+    defaultValueLabel: 默认值
+    fieldLabel: 字段*
+    fieldPlaceholder: 选择维度字段
     function:
       placeholder: 选择维度调整工具（组大小）
       none: 不分组
@@ -63,22 +63,22 @@ edit:
   filter:
     customize: 自订筛选器
     label: 筛选器
-    preset: 预设筛选器
-    footnote: 支援简化的 SQL 条件语法 （当 ...）。会评估变数如 {{0}}, {{1}}, {{2}} 和 {{3}} （在可用时）
-    placeholder: 栏位 1 等于 1 且 栏位 2 等于 232
+    preset: 默认筛选器
+    footnote: 支持简化的 SQL 条件语法 （当 ...）。会评估变量如 {{0}}, {{1}}, {{2}} 和 {{3}} （在可用时）
+    placeholder: 字段 1 等于 1 且 字段 2 等于 232
     noFilter: 选择筛选器
-    recordsCreatedLastMonth: 上个月建立的纪录
-    recordsCreatedLastQuarter: 上个季度建立的纪录
-    recordsCreatedLastYear: 去年建立的纪录
-    recordsCreatedThisMonth: 这个月建立的纪录
-    recordsCreatedThisQuarter: 这个季度建立的纪录
-    recordsCreatedThisYear: 今年建立的纪录
-  loadData: 载入资料
+    recordsCreatedLastMonth: 上个月创建的纪录
+    recordsCreatedLastQuarter: 上个季度创建的纪录
+    recordsCreatedLastYear: 去年创建的纪录
+    recordsCreatedThisMonth: 这个月创建的纪录
+    recordsCreatedThisQuarter: 这个季度创建的纪录
+    recordsCreatedThisYear: 今年创建的纪录
+  loadData: 加载资料
   metric:
     title: 指标
-    add: 新增指标
-    fieldLabel: 栏位*
-    fieldPlaceholder: 选择指标栏位
+    add: 添加指标
+    fieldLabel: 字段*
+    fieldPlaceholder: 选择指标字段
     fillArea: 填满线下区域
     fixTooltips: 永远显示标签
     options:
@@ -99,7 +99,7 @@ edit:
       description: 数值相同的指标将会堆叠
     lineStyle:
       label: 线条样式
-      default: 预设
+      default: 默认
       smooth: 平滑
       step: 阶梯
     angle:
@@ -150,10 +150,10 @@ edit:
     relativePrecision: '精确度：'
     cumulative: 累积
   module:
-    label: 模组*
-    placeholder: 选择模组
+    label: 模块*
+    placeholder: 选择模块
     title: 资料来源
-  title: 图表建立器
+  title: 图表创建器
   unconfiguredReport: 未设置的报告
   yAxis:
     axisOnRight: 将座标轴置于右侧
@@ -192,12 +192,12 @@ edit:
         center: 中心
       scrollable: 可卷动
       position:
-        customize: 预设位置
+        customize: 默认位置
         top: 最上方
         right: 右侧
         bottom: "最下方\n"
         left: 左侧
-      valueRange: 数值可以设定为像素 20 或百分比 20%
+      valueRange: 数值可以设置为像素 20 或百分比 20%
       options:
         label: 选项
     tooltip:
@@ -207,20 +207,20 @@ edit:
         label: 自订格式
         description: '{a} - 指标标签，{b} - 维度值， {c} - 指标值， {d} - 指标值百分比'
         placeholder: '{a}<br />{b}：{c} （{d}%）'
-        disclaimer: 在格式化栏位中新增数值将会禁用数字格式、前缀和后缀，反之亦然
+        disclaimer: 在格式化字段中添加数值将会禁用数字格式、前缀和后缀，反的亦然
     offset:
       label: 间距
-      default: 预设间距
+      default: 默认间距
       position:
         top: 最上方
         right: 右侧
         bottom: "最下方\n"
         left: 左侧
-      valueRange: 数值可以设定为像素 20 或百分比 20%
+      valueRange: 数值可以设置为像素 20 或百分比 20%
   toolbox:
     label: 工具
     saveAsImage:
-      label: 显示「储存为图片」按钮
+      label: 显示「存储为图片」按钮
     timeline:
       label: 时间线
       options:
@@ -245,15 +245,15 @@ edit:
         accounting: 会计编号
       description:
         accounting: 负数将转换为正数并以括号括住，而数值 0 则以破折号取代
-import: '汇入图表：'
-newLabel: '建立新图表：'
+import: '导入图表：'
+newLabel: '创建新图表：'
 name: 图表名称*
-handle: 代号
-generalSettings: 一般设定
+handle: 标识符
+generalSettings: 一般设置
 notification:
-  loadFailed: 无法载入图表
-  saveFailed: "无法储存此图表\n"
-  saved: 图表已储存
+  loadFailed: 无法加载图表
+  saveFailed: "无法存储此图表\n"
+  saved: 图表已存储
   deleteFailed: "无法删除此图表\n"
   deleted: 图表已删除
 searchPlaceholder: 在此 namespace 搜寻图表

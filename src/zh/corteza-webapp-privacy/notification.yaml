@@ -4,4 +4,4 @@ general:
   warning: 警告
 list:
   load:
-    error: 资源列表载入失败
+    error: 资源列表加载失败

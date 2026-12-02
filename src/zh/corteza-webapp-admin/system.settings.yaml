@@ -1,5 +1,5 @@
 editor:
-  title: 系统设定
+  title: 系统设置
   auth:
     title: 验证
     url: 网址
@@ -10,48 +10,48 @@ editor:
         enabled: 已启用密码重设
       password-constraints:
         title: 密码限制
-        ignored-security: 系统设定为不检查密码安全限制，若部署至生产环境会有安全疑虑。如果已部署至生产环境，请联系管理员更新系统配置 (the AUTH_PASSWORD_SECURITY .env variable)。
+        ignored-security: 系统配置为不检查密码安全限制，这在生产环境部署中会带来安全威胁。如果已部署至生产环境，请联系管理员更新系统配置（the AUTH_PASSWORD_SECURITY .env variable）。
         min-length: 最短长度
-        min-length-description: 至少须含 8 个字元
-        min-num-count: 最少字元数
-        min-num-count-description: 密码须包含特定数量之字元（无法为零）
-        min-special-count: 最少特殊字元数
-        min-special-count-description: 密码须包含特定数量之特殊字元（无法为零）
-        min-upper-case-length: 最少大写字元数
-        min-upper-case-description: 密码须包含特定数量之大写字元（无法为零）
-        min-lower-case-length: 最少小写字元数
-        min-lower-case-description: 密码须包含特定数量之小写字元（无法为零）
+        min-length-description: 至少需要包含 8 个字符
+        min-num-count: 最少字符数
+        min-num-count-description: 密码必须包含指定数量的数字（设为 0 时禁用）
+        min-special-count: 最少特殊字符数
+        min-special-count-description: 密码必须包含指定数量的特殊字符（设为 0 时禁用）
+        min-upper-case-length: 最少大写字符数
+        min-upper-case-description: 密码必须包含指定数量的大写字符（设为 0 时禁用）
+        min-lower-case-length: 最少小写字符数
+        min-lower-case-description: 密码必须包含指定数量的小写字符（设为 0 时禁用）
       signup:
-        email-confirmation-required: 需完成注册信箱验证
+        email-confirmation-required: 需完成注册邮箱验证
         enabled: 已启用注册
         split-credentials-check:
-          description: '将登入流程拆分为两步骤：首先收集输入之电子邮件，然后在第二个画面显示密码输入栏位。当使用者未设定密码且只有一个身份识别提供者（IdP）时，自动将使用者导向外部身份识别提供者'
-          label: 启用分步验证资讯之检查
+          description: '将登录流程拆分为两步：先收集用户输入的电子邮件，然后在第二个界面显示密码输入字段。当用户未设置密码且只有一个身份认证提供者（IdP）时，自动将用户转到外部身份认证提供者'
+          label: 启用分步验证信息的检查
       profile-avatar:
         enabled: 已启用个人头像
       send-user-invite-email:
         title: 邀请邮件
-        enabled: 建立帐号后寄送邀请邮件
-        description: 启用后，此设定会透过 CLI（命令列介面）向新建立的使用者发送一封邀请邮件
+        enabled: 创建账户后发送邀请邮件
+        description: 启用后，此设置会通过 CLI（命令行界面）向新创建的用户发送一封邀请邮件
         expires:
           label: 有效期限
           description: 邀请代码会在多久后失效
     mail:
-      title: 验证邮件之寄件人信箱
-      from-address: 寄件人信箱
-      from-name: 寄件人姓名
-      validate-email: 请输入有效之电子邮件信箱
+      title: 验证邮件的发送人邮箱
+      from-address: 发送人邮箱
+      from-name: 发送人姓名
+      validate-email: 请输入有效的电子邮箱地址
     mfa:
-      title: 多重要素验证
+      title: 多因素认证
       TOTP:
         enabled: 启用基于时间的一次性密码
-        enforced: 所有使用者皆需使用基于时间的一次性密码
+        enforced: 要求所有用户使用基于时间的一次性密码
         issuer:
-          description: 使用者设定验证时，发行者名称将会传送至验证器应用程式
+          description: 用户设置验证时，发行者名称将会发送至验证器应用程序
           label: 发行者
       emailOTP:
-        enabled: 启用透过电子邮件传送的一次性密码
-        enforced: 所有使用者皆需使用透过电子邮件传送的一次性密码
+        enabled: 启用通过电子邮件发送的一次性密码
+        enforced: 要求所有用户使用通过电子邮件发送的一次性密码
         expires:
           description: 密码会在多久后失效
           label: 有效期限
@@ -59,10 +59,10 @@ editor:
       title: 自动登出
       enabled:
         label: 已启用
-        description: 使用者闲置超过特定时间后，系统将其自动登出
+        description: 用户无操作超过特定时间后，系统会自动将其登出
       timeout:
-        label: 逾时
-        description: 系统自动登出使用者前之闲置秒数
+        label: 超时
+        description: 系统自动登出用户前的无操作秒数
   external:
     title: 外部验证提供者
     enabled: 启用外部验证
@@ -73,69 +73,69 @@ editor:
         info: 发行者，客户 ID
     standard:
       enabled: 已启用
-      apiAccess: 应用程式介面权限
-      clientKey: 客户端金钥
+      apiAccess: 应用程序界面权限
+      clientKey: 客户端密钥
       clientSecret: 密文
     oidc:
-      add: 新增 OIDC 身份提供者
+      add: 添加 OIDC 身份提供者
       enabled: 已启用
-      handle: 代号
+      handle: 凭据
       title: OpenID Connect
       issuer: OIDC 发行者网址
-      issuerHint: 在此可见 /.well-known/openid-configuration 之网址（不含 /.well-known/openid-configuration 部分）
-      clientKey: 客户金钥
+      issuerHint: 在此可见 /.well-known/openid-configuration 的网址（不含 /.well-known/openid-configuration 部分）
+      clientKey: 客户密钥
       clientSecret: 密文
       scope: 授权范围
-      scopePlaceholder: 列出支援的授权范围
-      scopeHint: 请使用空格分隔字串
+      scopePlaceholder: 列出支持的授权范围
+      scopeHint: 请使用空格分隔字符串
     saml:
       enabled: 已启用
       title: SAML 
       requests:
-        title: 请求设定
+        title: 请求设置
         sign-requests: 签署请求
         sign-method: 签署方式
         binding: 绑定
-        binding-redirect: HTTP 重新导向
+        binding-redirect: HTTP 重定向
         binding-post: HTTP POST
       cert:
-        public: 公开金钥
-        private: 私密金钥
+        public: 公开密钥
+        private: 私密密钥
       name: 名称
       certificate: 凭证
       idp:
-        title: 身分提供者
-        ident-handle: 代号栏位
-        ident-identifier: 识别码栏位
-        ident-name: 名称栏位
+        title: 身份提供者
+        ident-handle: 凭据字段
+        ident-identifier: 识别码字段
+        ident-name: 名称字段
         url: 网址
       desc:
-        name: 登入画面显示之身份提供者名称 （以 <name> 登入）
+        name: 登录界面显示的身份提供者名称（以 <name> 登录）
         cert:
           public: 内容将以最小化显示
           private: 内容将以最小化显示
         requests:
-          sign-requests: 签署身分验证请求与声明
+          sign-requests: 签署身份验证请求与声明
           sign-method: 用于签署请求的签署方法
-          binding: 身份验证请求所使用的 HTTP 绑定方式，预设为 HTTP 重新导向（GET）
+          binding: 身份验证请求所使用的 HTTP 绑定方式，默认为 HTTP 重定向（GET）
         idp:
-          url: 身分提供者中继资料之存放位置
-          ident-handle: 于 Corteza 使用者代号或暱称上填写之身分提供者名称
-          ident-identifier: 于 Corteza 使用者电子邮件上填写之身分提供者名称
-          ident-name: 于 Corteza 使用者全名上填写之身分提供者名称
+          url: 身份提供者元数据的存放位置
+          ident-handle: 于 Corteza 用户标识符或昵称上填写的身份提供者名称
+          ident-identifier: 于 Corteza 用户电子邮件上填写的身份提供者名称
+          ident-name: 于 Corteza 用户全名上填写的身份提供者名称
     security:
-      title: 安全设定
+      title: 安全设置
       prohibited-roles:
-        description: 当使用者透过此提供者进行身分验证时，系统将会移除清单中指定的角色权限
+        description: 当用户通过此提供者进行身份验证时，系统会移除列表中指定的角色权限
         label: 禁用角色
       forced-roles:
-        description: 当使用者透过此提供者进行身分验证时，系统将会增添清单中指定的角色权限
+        description: 当用户通过此提供者进行身份验证时，系统会添加列表中指定的角色权限
         label: 强制角色
       permitted-roles:
-        description: 当使用者透过此提供者进行身分验证时，系统仅会增添清单中指定的角色权限
+        description: 当用户通过此提供者进行身份验证时，系统只会添加列表中指定的角色权限
         label: 允许角色
   bgScreen:
-    title: 验证背景画面
+    title: 验证背景界面
     image:
       uploader:
         label: 背景图片

@@ -3,4 +3,4 @@ general:
     permissions: 权限
   placeholder:
     handle: 特定识别码（a 至 z、0 至 9、底线、破折号）
-    invalid-handle-characters: 长度必须至少为 2 个字元。只能包含字母、数字、底线和点。必须以字母或数字结尾
+    invalid-handle-characters: 长度必须至少为 2 个字符。只能包含字母、数字、底线和点。必须以字母或数字结尾

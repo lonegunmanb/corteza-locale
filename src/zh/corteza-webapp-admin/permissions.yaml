@@ -3,36 +3,36 @@
 #  - inline permission table (admin interface only)
 #  - modal permission table (common perm. interface)
 ui:
-  save: 储存变更
+  save: 保存更改
   cancel: 取消
-  set-for: 为{{target}}设定权限
-  loading: 正在载入权限
+  set-for: 为{{target}}设置权限
+  loading: 正在加载权限
   notification:
     save:
-      success: 权限已储存
-      failed: 权限储存失败
+      success: 权限已保存
+      failed: 权限保存失败
   edit:
-    label: 用户身分
-    description: 选取身分以设定权限
+    label: 用户角色
+    description: 选择角色以设置权限
   evaluate:
-    description: 评估已套用的权限
+    description: 评估已授予的权限
   add:
     label: 添加
     title: 评估权限
-    save: 储存并关闭
+    save: 保存并关闭
     role:
-      label: 身分
-      placeholder: 选取身分
+      label: 角色
+      placeholder: 选择角色
     user:
       label: 用户
-      placeholder: 查找或选取用户
+      placeholder: 查找或选择用户
   tooltip:
     unknown-context:
-      user: 无法评估非特定资源下具情境身分之用户的权限
-      role: 无法评估非特定资源下情境身分的权限
+      user: 无法评估非特定资源下具有上下文角色的用户的权限
+      role: 无法评估非特定资源下上下文角色的权限
   access:
     allow: 允许
-    inherit: 接续
+    inherit: 继承
     deny: 拒绝
 resources:
   compose:
@@ -47,11 +47,11 @@ resources:
     module:
       operations:
         delete:
-          title: 删除任一模组
+          title: 删除任一模块
         read:
-          title: 读取任一模组
+          title: 读取任一模块
         update:
-          title: 更新任一模组
+          title: 更新任一模块
     namespace:
       operations:
         chart.create:
@@ -63,9 +63,9 @@ resources:
         manage:
           title: 管理任一 Namespace
         module.create:
-          title: 在任一 Namespace 中建立模组
+          title: 在任一 Namespace 中创建模块
         modules.search:
-          title: 列出并查找任一 Namespace 中的模组
+          title: 列出并查找任一 Namespace 中的模块
         page.create:
           title: 在任一 Namespace 中创建页面
         pages.search:

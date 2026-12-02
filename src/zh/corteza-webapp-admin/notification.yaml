@@ -2,30 +2,30 @@ general:
   error: 错误
   success: 成功
   warning: 警告
-notAllowed: 权限不足，无法进入。重新载入中
+notAllowed: 权限不足，无法进入。重新加载中
 list:
   load:
-    error: '资源列表载入失败'
+    error: '资源列表加载失败'
 user:
   external-auth-providers:
-    error: 无法载入第三方登入服务
-    success: 第三方登入服务已更新
+    error: 无法加载第三方登录服务
+    success: 第三方登录服务已更新
   fetch:
-    error: 用户载入失败
+    error: 用户加载失败
   roles:
-    error: 角色载入失败
+    error: 角色加载失败
   update:
     success: 用户更新成功
     error: 用户更新失败
   create:
-    success: 用户建立成功
-    error: 用户建立失败
+    success: 用户创建成功
+    error: 用户创建失败
   delete:
     success: 用户已删除
     error: 用户删除失败
   undelete:
-    success: 用户资料已还原
-    error: 用户资料还原失败
+    success: 用户资料已恢复
+    error: 用户资料恢复失败
   membershipUpdate:
     success: 会员更新成功
     error: 会员更新失败
@@ -33,8 +33,8 @@ user:
     success: 密码更新成功
     error: 密码更新失败
   sessionsRevoke:
-    success: 该时段已终止
-    error: 终止时段操作失败
+    success: 该会话已终止
+    error: 终止会话操作失败
   suspend:
     success: 用户已被停用
     error: 用户停用失败
@@ -42,19 +42,19 @@ user:
     success: 用户已恢复使用
     error: 用户停用失败
   import:
-    success: 用户汇入成功
+    success: 用户导入成功
   avatarUpload:
     success: 头像更新成功
     error: 头像更新失败
   avatarSettings:
-    success: 头像设定已更新
-    error: 头像设定更新失败
+    success: 头像设置已更新
+    error: 头像设置更新失败
   avatarDelete:
     success: 头像已删除
     error: 头像删除失败
 role:
   fetch:
-    error: 角色载入失败
+    error: 角色加载失败
   create:
     success: 角色创建成功
     error: 角色创建失败
@@ -65,7 +65,7 @@ role:
     success: 角色已删除
     error: 角色删除失败
   undelete:
-    error: 角色还原失败
+    error: 角色恢复失败
   archive:
     success: 角色存档成功
     error: 角色存档失败
@@ -77,14 +77,14 @@ role:
     error: 会员更新失败
 userGroup:
   fetch:
-    error: 用户群组载入失败
+    error: 用户群组加载失败
   roles:
-    error: 用户群组角色载入失败
+    error: 用户群组角色加载失败
   membershipUpdate:
     success: 用户群组会员更新成功
     error: 用户群组会员更新失败
   create:
-    success: 用户群组已建立
+    success: 用户群组已创建
     error: 用户群组创建失败
   update:
     success: 用户群组已更新
@@ -93,32 +93,32 @@ userGroup:
     success: 用户群组已删除
     error: 用户群组删除失败
   undelete:
-    success: 用户群组已还原
-    error: 用户群组还原失败
+    success: 用户群组已恢复
+    error: 用户群组恢复失败
 application:
   fetch:
-    error: 应用程式载入失败
+    error: 应用程序加载失败
   update:
-    success: 应用程式已更新
-    error: 应用程式更新失败
+    success: 应用程序已更新
+    error: 应用程序更新失败
   create:
-    success: 应用程式已建立
-    error: 应用程式建立失败
+    success: 应用程序已创建
+    error: 应用程序创建失败
   delete:
-    success: 应用程式已删除
-    error: 应用程式删除失败
+    success: 应用程序已删除
+    error: 应用程序删除失败
   undelete:
-    success: 应用程式已还原
-    error: 应用程式还原失败
+    success: 应用程序已恢复
+    error: 应用程序恢复失败
   assetsUpload:
-    error: 应用程式资源上传失败
+    error: 应用程序资源上传失败
 template:
   fetch:
-    error: 模板载入失败
+    error: 模板加载失败
   fetchPartials:
-    error: 部分模板载入失败
+    error: 部分模板加载失败
   create:
-    success: 模板建立成功
+    success: 模板创建成功
     error: 模板创建失败
   update:
     success: 模板已更新
@@ -127,45 +127,45 @@ template:
     success: 模板已删除
     error: 模板删除失败
   undelete:
-    success: 模板已还原
-    error: 模板还原失败
+    success: 模板已恢复
+    error: 模板恢复失败
   driver:
-    error: 范本渲染驱动程式载入失败
+    error: 模板渲染驱动程序加载失败
   preview:
-    error: 模板预览载入失败
+    error: 模板预览加载失败
 authclient:
   fetch:
-    error: 用户身份验证载入失败
+    error: 身份验证客户端加载失败
   create:
-    success: 用户身份验证成立
-    error: 用户身份验证失败
+    success: 身份验证客户端已创建
+    error: 身份验证客户端创建失败
   update:
-    success: 用户身份验证已更新
-    error: 用户身份验证更新失败
+    success: 身份验证客户端已更新
+    error: 身份验证客户端更新失败
   delete:
-    success: 用户身份已删除
-    error: 用户身份删除失败
+    success: 身份验证客户端已删除
+    error: 身份验证客户端删除失败
   undelete:
-    success: 用户身份已还原
-    error: 用户身份还原失败
+    success: 身份验证客户端已恢复
+    error: 身份验证客户端恢复失败
 queue:
   fetch:
-    error: 伫列载入失败
+    error: 队列加载失败
   create:
-    success: 伫列已建立
-    error: 伫列创建失败
+    success: 队列已创建
+    error: 队列创建失败
   update:
-    success: 伫列已更新
-    error: 伫列更新失败
+    success: 队列已更新
+    error: 队列更新失败
   delete:
-    success: 伫列已删除
-    error: 伫列删除失败
+    success: 队列已删除
+    error: 队列删除失败
   undelete:
-    success: 伫列已还原
-    error: 伫列还原失败
+    success: 队列已恢复
+    error: 队列恢复失败
 gateway:
   fetch:
-    error: 路由载入失败
+    error: 路由加载失败
   create:
     success: 路由已创建
     error: 路由创建失败
@@ -174,7 +174,7 @@ gateway:
     error: 路由更新失败
   filter:
     fetch:
-      error: 筛选器载入失败
+      error: 筛选器加载失败
     update:
       success: 筛选器已更新
       error: 筛选器更新失败
@@ -182,42 +182,42 @@ gateway:
     success: 路由已删除
     error: 路由删除失败
   undelete:
-    success: 路由已还原
-    error: 路由还原失败
+    success: 路由已恢复
+    error: 路由恢复失败
   profiler:
     fetch:
-      error: 请求载入失败
+      error: 请求加载失败
     purge:
       success: 请求已清除
       error: 请求清除失败
 workflow:
   fetch:
-    error: 工作流程载入失败
+    error: 工作流加载失败
   trigger:
-    error: 触发器载入失败
+    error: 触发器加载失败
   create:
-    success: "工作流程已创建\n"
-    error: 工作流程创建失败
+    success: 工作流已创建
+    error: 工作流创建失败
   update:
-    success: 工作流程已更新
-    error: 工作流程更新失败
+    success: 工作流已更新
+    error: 工作流更新失败
   delete:
-    success: 工作流程已删除
-    error: 工作流程删除失败
+    success: 工作流已删除
+    error: 工作流删除失败
   undelete:
-    success: 工作流程已还原
-    error: 工作流程还原失败
+    success: 工作流已恢复
+    error: 工作流恢复失败
 session:
   fetch:
-    error: 该时段载入失败
+    error: 该会话加载失败
   trigger:
-    error: 触发器载入失败
+    error: 触发器加载失败
   cancel:
-    success: 工作时段已取消
-    error: 工作时段取消失败
+    success: 会话已取消
+    error: 会话取消失败
 federation:
   fetch:
-    error: 节点载入失败
+    error: 节点加载失败
   create:
     success: 节点已创建
     error: 节点创建失败
@@ -228,10 +228,10 @@ federation:
     success: 节点已删除
     error: 节点删除失败
   undelete:
-    success: 节点已还原
-    error: 节点还原失败
+    success: 节点已恢复
+    error: 节点恢复失败
   url:
-    error: 已产生网址载入失败
+    error: 生成网址加载失败
   email:
     success: 邮件成功发送
     error: 邮件发送失败
@@ -243,30 +243,30 @@ federation:
     error: 握手失败
 sensitivityLevel:
   create:
-    success: 敏感度等级已建立
-    error: 敏感度等级建立失败
+    success: 敏感度等级已创建
+    error: 敏感度等级创建失败
   delete:
     success: 敏感度等级已删除
     error: 敏感度等级删除失败
   fetch:
-    success: 敏感度等级已载入
-    error: 敏感度等级载入失败
+    success: 敏感度等级已加载
+    error: 敏感度等级加载失败
   undelete:
-    success: 敏感度等级已还原
-    error: 敏感度等级还原失败
+    success: 敏感度等级已恢复
+    error: 敏感度等级恢复失败
   update:
     success: 敏感度等级更新成功
     error: 敏感度等级更新失败
 settings:
   system:
     fetch:
-      error: 系统设定载入失败
+      error: 系统设置加载失败
     auth:
-      success: 身份验证设定更新成功
-      error: 身份验证设定更新失败
+      success: 身份验证设置更新成功
+      error: 身份验证设置更新失败
     external:
-      success: 外部设定更新成功
-      error: 外部设定更新失败
+      success: 外部设置更新成功
+      error: 外部设置更新失败
     bgScreen:
       style:
         success: 身份验证背景样式更新成功
@@ -275,50 +275,50 @@ settings:
       success: SMTP 配置检查通过
       error: "SMTP 配置检查失败\n"
     apigw:
-      success: 整合闸道器设定储存成功
-      error: 整合闸道器设定更新失败
+      success: 集成网关设置保存成功
+      error: 集成网关设置更新失败
   compose:
     fetch:
-      error: 撰写设定载入失败
+      error: 撰写设置加载失败
     update:
-      success: 撰写设定更新成功
-      error: 撰写设定更新失败
+      success: 撰写设置更新成功
+      error: 撰写设置更新失败
   ui:
     fetch:
-      error: UI 设定载入失败
+      error: UI 设置加载失败
     update:
-      success: UI 设定更新成功
-      error: UI 设定更新失败
+      success: UI 设置更新成功
+      error: UI 设置更新失败
   theming:
     fetch:
-      error: 布景主题设定载入失败
+      error: 布景主题设置加载失败
     update:
-      success: 布景主题设定更新成功
-      error: 布景主题设定更新失败
+      success: 布景主题设置更新成功
+      error: 布景主题设置更新失败
   navigation:
     fetch:
-      error: 导航设定载入失败
+      error: 导航设置加载失败
     update:
-      success: 导航设定更新成功
-      error: 导航设定更新失败
+      success: 导航设置更新成功
+      error: 导航设置更新失败
   location:
     fetch:
-      error: 目的地设定载入失败
+      error: 目的地设置加载失败
     update:
-      success: 目的地设定已更新
-      error: 目的地设定更新失败
+      success: 目的地设置已更新
+      error: 目的地设置更新失败
   code-snippet:
     fetch:
-      error: 程式码片段载入失败
+      error: 代码片段加载失败
     update:
-      success: 程式码片段更新成功，请重新整理页面以查看变更
-      error: 程式码片段更新失败
+      success: 代码片段更新成功，请刷新页面以查看变更
+      error: 代码片段更新失败
     delete:
-      success: 程式码片段删除成功，请重新整理页面以查看变更
-      error: 程式码片段删除失败
+      success: 代码片段删除成功，请刷新页面以查看变更
+      error: 代码片段删除失败
 permissions:
   fetch:
-    error: 权限载入失败
+    error: 权限加载失败
   update:
     success: 权限更新成功
     error: 权限更新失败
@@ -326,7 +326,7 @@ permissions:
     success: 权限已复制
     error: 权限复制失败
   role:
-    error: 角色新增不成功
+    error: 角色添加不成功
 connection:
   fetch:
     error: 连线读取失败
@@ -340,5 +340,5 @@ connection:
     success: 连线已删除
     error: 连线删除失败
   undelete:
-    success: 连线已还原
-    error: 连线还原失败
+    success: 连线已恢复
+    error: 连线恢复失败

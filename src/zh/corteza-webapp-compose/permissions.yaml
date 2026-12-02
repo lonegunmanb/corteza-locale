@@ -1,35 +1,35 @@
 ui:
-  save: 储存变更
+  save: 保存更改
   cancel: 取消
-  set-for: 为{{target}}设定权限
-  loading: 正在载入权限
+  set-for: 为{{target}}设置权限
+  loading: 正在加载权限
   label: 权限管理
   notification:
     save:
-      success: 权限已储存
-      failed: 权限储存失败
+      success: 权限已保存
+      failed: 权限保存失败
   edit:
-    label: 用户身分
-    description: 选取身分以设定权限
+    label: 用户角色
+    description: 选择角色以设置权限
   evaluate:
-    description: 评估已套用的权限
+    description: 评估已授予的权限
   add:
     label: 添加
     title: 评估权限
-    save: 储存并关闭
+    save: 保存并关闭
     role:
-      label: 身分
-      placeholder: 选取身分
+      label: 角色
+      placeholder: 选择角色
     user:
       label: 用户
-      placeholder: 查找或选取用户
+      placeholder: 查找或选择用户
   tooltip:
     unknown-context:
-      user: 无法评估非特定资源下具情境身分之用户的权限
-      role: 无法评估非特定资源下情境身分的权限
+      user: 无法评估非特定资源下具有上下文角色的用户的权限
+      role: 无法评估非特定资源下上下文角色的权限
   access:
     allow: 允许
-    inherit: 接续
+    inherit: 继承
     deny: 拒绝
 resources:
   compose:
@@ -48,21 +48,21 @@ resources:
           specific: 删除 Namespace "{{target}}"
           title: 删除任一 Namespace
         manage:
-          description: 允许 Namespace 的管理员页面存取权
+          description: 允许 Namespace 的管理员页面访问权
           specific: 管理 Namespace "{{target}}"
           title: 管理任一 Namespace
         export:
           specific: 汇出 Namespace "{{target}}"
           title: 汇出任一 Namespace
         module.create:
-          specific: 在 Namespace "{{target}}" 中建立模组
-          title: 在任一 Namespace 中建立模组
+          specific: 在 Namespace "{{target}}" 中创建模块
+          title: 在任一 Namespace 中创建模块
         modules.export:
-          specific: 汇出 Namespace "{{target}}" 中的模组
-          title: 汇出任一 Namespace 中的模组
+          specific: 汇出 Namespace "{{target}}" 中的模块
+          title: 汇出任一 Namespace 中的模块
         modules.search:
-          specific: 列出并查找 Namespace "{{target}}" 中的模组
-          title: 列出并查找任一 Namespace 中的模组
+          specific: 列出并查找 Namespace "{{target}}" 中的模块
+          title: 列出并查找任一 Namespace 中的模块
         page.create:
           specific: 在 Namespace "{{target}}" 中创建页面
           title: 在任一 Namespace 中创建页面
@@ -87,86 +87,86 @@ resources:
       tooltip: 表格权限
       operations:
         delete:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 删除表格 "{{target}}"
           title: 删除任一表格
         read:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 读取表格 "{{target}}"
           title: 读取任一表格
         update:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 更新表格 "{{target}}"
           title: 更新任一表格
     module:
-      all: 模组总览
-      specific: 模组 "{{target}}"
-      tooltip: 模组权限
+      all: 模块总览
+      specific: 模块 "{{target}}"
+      tooltip: 模块权限
       operations:
         delete:
-          description: '预设：拒绝'
-          specific: 删除模组 "{{target}}"
-          title: 删除任一模组
+          description: '默认：拒绝'
+          specific: 删除模块 "{{target}}"
+          title: 删除任一模块
         read:
-          description: '预设：拒绝'
-          specific: 读取模组 "{{target}}"
-          title: 读取任一模组
+          description: '默认：拒绝'
+          specific: 读取模块 "{{target}}"
+          title: 读取任一模块
         record.create:
-          description: '预设：拒绝'
-          specific: 创建模组 "{{target}}" 的记录
-          title: 创建任一模组的记录
+          description: '默认：拒绝'
+          specific: 创建模块 "{{target}}" 的记录
+          title: 创建任一模块的记录
         records.search:
-          description: '预设：拒绝'
-          specific: 列出并查找模组 "{{target}}" 的记录
-          title: 列出并查找任一模组的记录
+          description: '默认：拒绝'
+          specific: 列出并查找模块 "{{target}}" 的记录
+          title: 列出并查找任一模块的记录
         update:
-          description: '预设：拒绝'
-          specific: 更新模组 "{{target}}"
-          title: 更新任一模组
+          description: '默认：拒绝'
+          specific: 更新模块 "{{target}}"
+          title: 更新任一模块
         'owned-record.create':
-          description: '预设：拒绝'
-          specific: 创建模组 "{{target}}" 的记录时一并管理拥有者
-          title: 创建任一模组的记录时一并管理拥有者
-          all-specific: 创建模组 "{{ target }}" 的记录时一并管理拥有者
+          description: '默认：拒绝'
+          specific: 创建模块 "{{target}}" 的记录时一并管理所有者
+          title: 创建任一模块的记录时一并管理所有者
+          all-specific: 创建模块 "{{ target }}" 的记录时一并管理所有者
     module-field:
-      all: 模组栏位总览
-      specific: 栏位 "{{target}}"
-      all-specific: 模组 "{{ target }}" 的模组栏位总览
-      tooltip: 模组栏位权限
+      all: 模块字段总览
+      specific: 字段 "{{target}}"
+      all-specific: 模块 "{{ target }}" 的模块字段总览
+      tooltip: 模块字段权限
       operations:
         record.value.read:
-          description: '预设：拒绝'
-          specific: '读取 "{{target}}" 记录栏位'
-          title: 读取任一模组的记录栏位
-          all-specific: 读取模组 "{{ target }}" 的记录栏位
+          description: '默认：拒绝'
+          specific: '读取 "{{target}}" 记录字段'
+          title: 读取任一模块的记录字段
+          all-specific: 读取模块 "{{ target }}" 的记录字段
         record.value.update:
-          description: '预设：拒绝'
-          specific: '更新 "{{target}}" 记录栏位值'
-          title: 更新任一模组的记录栏位值
-          all-specific: 更新模组 "{{ target }}" 的记录栏位值
+          description: '默认：拒绝'
+          specific: '更新 "{{target}}" 记录字段值'
+          title: 更新任一模块的记录字段值
+          all-specific: 更新模块 "{{ target }}" 的记录字段值
     page:
       all: 页面总览
       specific: 页面 "{{target}}"
       tooltip: 页面权限
       operations:
         delete:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 删除页面 "{{target}}"
           title: 删除任一页面
         read:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 读取页面 "{{target}}"
           title: 读取任一页面
         update:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 更新页面 "{{target}}"
           title: 更新任一页面
         page-layout.create:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 创建页面 "{{target}}" 的页面配置
           title: 创建页面配置
         page-layouts.search:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 列出页面 "{{target}}" 的页面配置
           title: 列出页面配置
     page-layout:
@@ -176,53 +176,53 @@ resources:
       all-specific: 页面 "{{ target }}" 的页面配置总览
       operations:
         read:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 读取页面配置 "{{target}}"
           title: 读取任一页面配置
           all-specific: 读取页面 "{{ target }}" 的页面配置
         update:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 更新页面配置 "{{target}}"
           title: 更新任一页面配置
           all-specific: 更新页面 "{{ target }}" 的页面配置
         delete:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 删除页面配置 "{{target}}"
           title: 删除任一页面配置
           all-specific: 删除页面 "{{ target }}" 的页面配置
     record:
       all: 记录总览
       specific: 记录 "{{target}}"
-      all-specific: 模组 "{{ target }}" 的记录总览
+      all-specific: 模块 "{{ target }}" 的记录总览
       tooltip: 记录权限
       operations:
         delete:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 删除记录 "{{target}}"
-          title: 删除任一模组的记录
-          all-specific: 删除模组 "{{ target }}" 的记录
+          title: 删除任一模块的记录
+          all-specific: 删除模块 "{{ target }}" 的记录
         undelete:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 恢复记录 "{{target}}"
-          title: 恢复任一模组的记录
-          all-specific: 恢复模组 "{{ target }}" 的记录
+          title: 恢复任一模块的记录
+          all-specific: 恢复模块 "{{ target }}" 的记录
         read:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 读取记录 "{{target}}"
-          title: 读取任一模组的记录
-          all-specific: 读取模组 "{{ target }}" 的记录
+          title: 读取任一模块的记录
+          all-specific: 读取模块 "{{ target }}" 的记录
         update:
-          description: '预设：拒绝'
+          description: '默认：拒绝'
           specific: 更新记录 "{{target}}"
-          title: 更新任一模组的记录
-          all-specific: 更新模组 "{{ target }}" 的记录
+          title: 更新任一模块的记录
+          all-specific: 更新模块 "{{ target }}" 的记录
         'owner.manage':
-          description: '预设：拒绝'
-          specific: 管理记录 "{{target}}" 的拥有者
-          title: 管理任一模组的记录拥有者
-          all-specific: 管理模组 "{{ target }}" 的记录拥有者
+          description: '默认：拒绝'
+          specific: 管理记录 "{{target}}" 的所有者
+          title: 管理任一模块的记录所有者
+          all-specific: 管理模块 "{{ target }}" 的记录所有者
         'revisions.search':
-          description: '预设：拒绝'
-          specific: 存取记录 "{{target}}" 的修订
-          title: 存取记录修订
-          all-specific: 存取记录修订
+          description: '默认：拒绝'
+          specific: 访问记录 "{{target}}" 的修订
+          title: 访问记录修订
+          all-specific: 访问记录修订
