@@ -1,7 +1,7 @@
 general:
-  error: 錯誤
+  error: 错误
   success: 成功
   warning: 警告
 list:
   load:
-    error: 資源列表載入失敗
+    error: 资源列表加载失败

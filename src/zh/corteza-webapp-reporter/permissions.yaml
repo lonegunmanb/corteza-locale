@@ -1,33 +1,33 @@
 ui:
-  save: 儲存變更
+  save: 保存更改
   cancel: 取消
-  set-for: 為{{target}}設定權限
-  loading: 正在載入權限
-  label: 權限管理
+  set-for: 为{{target}}设置权限
+  loading: 正在加载权限
+  label: 权限管理
   notification:
     save:
-      success: 權限已儲存
-      failed: 權限儲存失敗
+      success: 权限已保存
+      failed: 权限保存失败
   edit:
-    label: 用戶身分
-    description: 選取身分以設定權限
+    label: 用户角色
+    description: 选择角色以设置权限
   evaluate:
-    description: 評估已套用的權限
+    description: 评估已应用的权限
   add:
     label: 添加
-    title: 評估權限
-    save: 儲存並關閉
+    title: 评估权限
+    save: 保存并关闭
     role:
-      label: 身分
-      placeholder: 選取身分
+      label: 角色
+      placeholder: 选择角色
     user:
-      label: 用戶
-      placeholder: 查找或選取用戶
+      label: 用户
+      placeholder: 查找或选择用户
   tooltip:
     unknown-context:
-      user: 無法評估非特定資源下具情境身分之用戶的權限
-      role: 無法評估非特定資源下情境身分的權限
+      user: 无法评估非特定资源下具有上下文角色的用户的权限
+      role: 无法评估非特定资源下上下文角色的权限
   access:
-    allow: 允許
-    inherit: 接續
-    deny: 拒絕
+    allow: 允许
+    inherit: 继承
+    deny: 拒绝

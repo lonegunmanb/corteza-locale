@@ -1,344 +1,344 @@
 general:
-  error: 錯誤
+  error: 错误
   success: 成功
   warning: 警告
-notAllowed: 權限不足，無法進入。重新載入中
+notAllowed: 权限不足，无法进入。重新加载中
 list:
   load:
-    error: '資源列表載入失敗'
+    error: '资源列表加载失败'
 user:
   external-auth-providers:
-    error: 無法載入第三方登入服務
-    success: 第三方登入服務已更新
+    error: 无法加载第三方登录服务
+    success: 第三方登录服务已更新
   fetch:
-    error: 用戶載入失敗
+    error: 用户加载失败
   roles:
-    error: 角色載入失敗
+    error: 角色加载失败
   update:
-    success: 用戶更新成功
-    error: 用戶更新失敗
+    success: 用户更新成功
+    error: 用户更新失败
   create:
-    success: 用戶建立成功
-    error: 用戶建立失敗
+    success: 用户创建成功
+    error: 用户创建失败
   delete:
-    success: 用戶已刪除
-    error: 用戶刪除失敗
+    success: 用户已删除
+    error: 用户删除失败
   undelete:
-    success: 用戶資料已還原
-    error: 用戶資料還原失敗
+    success: 用户资料已恢复
+    error: 用户资料恢复失败
   membershipUpdate:
-    success: 會員更新成功
-    error: 會員更新失敗
+    success: 会员更新成功
+    error: 会员更新失败
   passwordChange:
-    success: 密碼更新成功
-    error: 密碼更新失敗
+    success: 密码更新成功
+    error: 密码更新失败
   sessionsRevoke:
-    success: 該時段已終止
-    error: 終止時段操作失敗
+    success: 该会话已终止
+    error: 终止会话操作失败
   suspend:
-    success: 用戶已被停用
-    error: 用戶停用失敗
+    success: 用户已被停用
+    error: 用户停用失败
   unsuspend:
-    success: 用戶已恢復使用
-    error: 用戶停用失敗
+    success: 用户已恢复使用
+    error: 用户停用失败
   import:
-    success: 用戶匯入成功
+    success: 用户导入成功
   avatarUpload:
-    success: 頭像更新成功
-    error: 頭像更新失敗
+    success: 头像更新成功
+    error: 头像更新失败
   avatarSettings:
-    success: 頭像設定已更新
-    error: 頭像設定更新失敗
+    success: 头像设置已更新
+    error: 头像设置更新失败
   avatarDelete:
-    success: 頭像已刪除
-    error: 頭像刪除失敗
+    success: 头像已删除
+    error: 头像删除失败
 role:
   fetch:
-    error: 角色載入失敗
+    error: 角色加载失败
   create:
-    success: 角色創建成功
-    error: 角色創建失敗
+    success: 角色创建成功
+    error: 角色创建失败
   update:
     success: 角色更新成功
-    error: 角色更新失敗
+    error: 角色更新失败
   delete:
-    success: 角色已刪除
-    error: 角色刪除失敗
+    success: 角色已删除
+    error: 角色删除失败
   undelete:
-    error: 角色還原失敗
+    error: 角色恢复失败
   archive:
-    success: 角色存檔成功
-    error: 角色存檔失敗
+    success: 角色存档成功
+    error: 角色存档失败
   unarchive:
-    success: 角色取消存檔
-    error: 角色取消存檔失敗
+    success: 角色取消存档
+    error: 角色取消存档失败
   membershipUpdate:
-    success: 會員更新成功
-    error: 會員更新失敗
+    success: 会员更新成功
+    error: 会员更新失败
 userGroup:
   fetch:
-    error: 用戶群組載入失敗
+    error: 用户群组加载失败
   roles:
-    error: 用戶群組角色載入失敗
+    error: 用户群组角色加载失败
   membershipUpdate:
-    success: 用戶群組會員更新成功
-    error: 用戶群組會員更新失敗
+    success: 用户群组会员更新成功
+    error: 用户群组会员更新失败
   create:
-    success: 用戶群組已建立
-    error: 用戶群組創建失敗
+    success: 用户群组已创建
+    error: 用户群组创建失败
   update:
-    success: 用戶群組已更新
-    error: 用戶群組更新失敗
+    success: 用户群组已更新
+    error: 用户群组更新失败
   delete:
-    success: 用戶群組已刪除
-    error: 用戶群組刪除失敗
+    success: 用户群组已删除
+    error: 用户群组删除失败
   undelete:
-    success: 用戶群組已還原
-    error: 用戶群組還原失敗
+    success: 用户群组已恢复
+    error: 用户群组恢复失败
 application:
   fetch:
-    error: 應用程式載入失敗
+    error: 应用程序加载失败
   update:
-    success: 應用程式已更新
-    error: 應用程式更新失敗
+    success: 应用程序已更新
+    error: 应用程序更新失败
   create:
-    success: 應用程式已建立
-    error: 應用程式建立失敗
+    success: 应用程序已创建
+    error: 应用程序创建失败
   delete:
-    success: 應用程式已刪除
-    error: 應用程式刪除失敗
+    success: 应用程序已删除
+    error: 应用程序删除失败
   undelete:
-    success: 應用程式已還原
-    error: 應用程式還原失敗
+    success: 应用程序已恢复
+    error: 应用程序恢复失败
   assetsUpload:
-    error: 應用程式資源上傳失敗
+    error: 应用程序资源上传失败
 template:
   fetch:
-    error: 模板載入失敗
+    error: 模板加载失败
   fetchPartials:
-    error: 部分模板載入失敗
+    error: 部分模板加载失败
   create:
-    success: 模板建立成功
-    error: 模板創建失敗
+    success: 模板创建成功
+    error: 模板创建失败
   update:
     success: 模板已更新
-    error: 模板更新失敗
+    error: 模板更新失败
   delete:
-    success: 模板已刪除
-    error: 模板刪除失敗
+    success: 模板已删除
+    error: 模板删除失败
   undelete:
-    success: 模板已還原
-    error: 模板還原失敗
+    success: 模板已恢复
+    error: 模板恢复失败
   driver:
-    error: 範本渲染驅動程式載入失敗
+    error: 模板渲染驱动程序加载失败
   preview:
-    error: 模板預覽載入失敗
+    error: 模板预览加载失败
 authclient:
   fetch:
-    error: 用戶身份驗證載入失敗
+    error: 身份验证客户端加载失败
   create:
-    success: 用戶身份驗證成立
-    error: 用戶身份驗證失敗
+    success: 身份验证客户端已创建
+    error: 身份验证客户端创建失败
   update:
-    success: 用戶身份驗證已更新
-    error: 用戶身份驗證更新失敗
+    success: 身份验证客户端已更新
+    error: 身份验证客户端更新失败
   delete:
-    success: 用戶身份已刪除
-    error: 用戶身份刪除失敗
+    success: 身份验证客户端已删除
+    error: 身份验证客户端删除失败
   undelete:
-    success: 用戶身份已還原
-    error: 用戶身份還原失敗
+    success: 身份验证客户端已恢复
+    error: 身份验证客户端恢复失败
 queue:
   fetch:
-    error: 佇列載入失敗
+    error: 队列加载失败
   create:
-    success: 佇列已建立
-    error: 佇列創建失敗
+    success: 队列已创建
+    error: 队列创建失败
   update:
-    success: 佇列已更新
-    error: 佇列更新失敗
+    success: 队列已更新
+    error: 队列更新失败
   delete:
-    success: 佇列已刪除
-    error: 佇列刪除失敗
+    success: 队列已删除
+    error: 队列删除失败
   undelete:
-    success: 佇列已還原
-    error: 佇列還原失敗
+    success: 队列已恢复
+    error: 队列恢复失败
 gateway:
   fetch:
-    error: 路由載入失敗
+    error: 路由加载失败
   create:
-    success: 路由已創建
-    error: 路由創建失敗
+    success: 路由已创建
+    error: 路由创建失败
   update:
     success: 路由已更新
-    error: 路由更新失敗
+    error: 路由更新失败
   filter:
     fetch:
-      error: 篩選器載入失敗
+      error: 筛选器加载失败
     update:
-      success: 篩選器已更新
-      error: 篩選器更新失敗
+      success: 筛选器已更新
+      error: 筛选器更新失败
   delete:
-    success: 路由已刪除
-    error: 路由刪除失敗
+    success: 路由已删除
+    error: 路由删除失败
   undelete:
-    success: 路由已還原
-    error: 路由還原失敗
+    success: 路由已恢复
+    error: 路由恢复失败
   profiler:
     fetch:
-      error: 請求載入失敗
+      error: 请求加载失败
     purge:
-      success: 請求已清除
-      error: 請求清除失敗
+      success: 请求已清除
+      error: 请求清除失败
 workflow:
   fetch:
-    error: 工作流程載入失敗
+    error: 工作流加载失败
   trigger:
-    error: 觸發器載入失敗
+    error: 触发器加载失败
   create:
-    success: "工作流程已創建\n"
-    error: 工作流程創建失敗
+    success: 工作流已创建
+    error: 工作流创建失败
   update:
-    success: 工作流程已更新
-    error: 工作流程更新失敗
+    success: 工作流已更新
+    error: 工作流更新失败
   delete:
-    success: 工作流程已刪除
-    error: 工作流程刪除失敗
+    success: 工作流已删除
+    error: 工作流删除失败
   undelete:
-    success: 工作流程已還原
-    error: 工作流程還原失敗
+    success: 工作流已恢复
+    error: 工作流恢复失败
 session:
   fetch:
-    error: 該時段載入失敗
+    error: 该会话加载失败
   trigger:
-    error: 觸發器載入失敗
+    error: 触发器加载失败
   cancel:
-    success: 工作時段已取消
-    error: 工作時段取消失敗
+    success: 会话已取消
+    error: 会话取消失败
 federation:
   fetch:
-    error: 節點載入失敗
+    error: 节点加载失败
   create:
-    success: 節點已創建
-    error: 節點創建失敗
+    success: 节点已创建
+    error: 节点创建失败
   update:
-    success: 節點已更新
-    error: 節點更新失敗
+    success: 节点已更新
+    error: 节点更新失败
   delete:
-    success: 節點已刪除
-    error: 節點刪除失敗
+    success: 节点已删除
+    error: 节点删除失败
   undelete:
-    success: 節點已還原
-    error: 節點還原失敗
+    success: 节点已恢复
+    error: 节点恢复失败
   url:
-    error: 已產生網址載入失敗
+    error: 生成网址加载失败
   email:
-    success: 郵件成功發送
-    error: 郵件發送失敗
+    success: 邮件成功发送
+    error: 邮件发送失败
   pair:
-    success: 節點配對成功
-    error: 節點配對失敗
+    success: 节点配对成功
+    error: 节点配对失败
   handshake:
-    success: 握手完成，配對成功
-    error: 握手失敗
+    success: 握手完成，配对成功
+    error: 握手失败
 sensitivityLevel:
   create:
-    success: 敏感度等級已建立
-    error: 敏感度等級建立失敗
+    success: 敏感度等级已创建
+    error: 敏感度等级创建失败
   delete:
-    success: 敏感度等級已刪除
-    error: 敏感度等級刪除失敗
+    success: 敏感度等级已删除
+    error: 敏感度等级删除失败
   fetch:
-    success: 敏感度等級已載入
-    error: 敏感度等級載入失敗
+    success: 敏感度等级已加载
+    error: 敏感度等级加载失败
   undelete:
-    success: 敏感度等級已還原
-    error: 敏感度等級還原失敗
+    success: 敏感度等级已恢复
+    error: 敏感度等级恢复失败
   update:
-    success: 敏感度等級更新成功
-    error: 敏感度等級更新失敗
+    success: 敏感度等级更新成功
+    error: 敏感度等级更新失败
 settings:
   system:
     fetch:
-      error: 系統設定載入失敗
+      error: 系统设置加载失败
     auth:
-      success: 身份驗證設定更新成功
-      error: 身份驗證設定更新失敗
+      success: 身份验证设置更新成功
+      error: 身份验证设置更新失败
     external:
-      success: 外部設定更新成功
-      error: 外部設定更新失敗
+      success: 外部设置更新成功
+      error: 外部设置更新失败
     bgScreen:
       style:
-        success: 身份驗證背景樣式更新成功
-        error: 身份驗證背景樣式更新失敗
+        success: 身份验证背景样式更新成功
+        error: 身份验证背景样式更新失败
     smtpCheck:
-      success: SMTP 配置檢查通過
-      error: "SMTP 配置檢查失敗\n"
+      success: SMTP 配置检查通过
+      error: "SMTP 配置检查失败\n"
     apigw:
-      success: 整合閘道器設定儲存成功
-      error: 整合閘道器設定更新失敗
+      success: 集成网关设置保存成功
+      error: 集成网关设置更新失败
   compose:
     fetch:
-      error: 撰寫設定載入失敗
+      error: 撰写设置加载失败
     update:
-      success: 撰寫設定更新成功
-      error: 撰寫設定更新失敗
+      success: 撰写设置更新成功
+      error: 撰写设置更新失败
   ui:
     fetch:
-      error: UI 設定載入失敗
+      error: UI 设置加载失败
     update:
-      success: UI 設定更新成功
-      error: UI 設定更新失敗
+      success: UI 设置更新成功
+      error: UI 设置更新失败
   theming:
     fetch:
-      error: 佈景主題設定載入失敗
+      error: 布景主题设置加载失败
     update:
-      success: 佈景主題設定更新成功
-      error: 佈景主題設定更新失敗
+      success: 布景主题设置更新成功
+      error: 布景主题设置更新失败
   navigation:
     fetch:
-      error: 導航設定載入失敗
+      error: 导航设置加载失败
     update:
-      success: 導航設定更新成功
-      error: 導航設定更新失敗
+      success: 导航设置更新成功
+      error: 导航设置更新失败
   location:
     fetch:
-      error: 目的地設定載入失敗
+      error: 目的地设置加载失败
     update:
-      success: 目的地設定已更新
-      error: 目的地設定更新失敗
+      success: 目的地设置已更新
+      error: 目的地设置更新失败
   code-snippet:
     fetch:
-      error: 程式碼片段載入失敗
+      error: 代码片段加载失败
     update:
-      success: 程式碼片段更新成功，請重新整理頁面以查看變更
-      error: 程式碼片段更新失敗
+      success: 代码片段更新成功，请刷新页面以查看变更
+      error: 代码片段更新失败
     delete:
-      success: 程式碼片段刪除成功，請重新整理頁面以查看變更
-      error: 程式碼片段刪除失敗
+      success: 代码片段删除成功，请刷新页面以查看变更
+      error: 代码片段删除失败
 permissions:
   fetch:
-    error: 權限載入失敗
+    error: 权限加载失败
   update:
-    success: 權限更新成功
-    error: 權限更新失敗
+    success: 权限更新成功
+    error: 权限更新失败
   clone:
-    success: 權限已複製
-    error: 權限複製失敗
+    success: 权限已复制
+    error: 权限复制失败
   role:
-    error: 角色新增不成功
+    error: 角色添加不成功
 connection:
   fetch:
-    error: 連線讀取失敗
+    error: 连线读取失败
   update:
-    success: 連線更新成功
-    error: 連線更新失敗
+    success: 连线更新成功
+    error: 连线更新失败
   create:
-    success: 連線已成功創立
-    error: 連線創立失敗
+    success: 连线已成功创立
+    error: 连线创立失败
   delete:
-    success: 連線已刪除
-    error: 連線刪除失敗
+    success: 连线已删除
+    error: 连线删除失败
   undelete:
-    success: 連線已還原
-    error: 連線還原失敗
+    success: 连线已恢复
+    error: 连线恢复失败

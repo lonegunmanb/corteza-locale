@@ -1,10 +1,10 @@
 template:
-  title: 配置使用 TOTP 的双因素身份验证
+  title: 配置使用 TOTP 的双因素认证
   enforced: |
-    Corteza 管理员强制执行 TOTP 多因素身份验证。
+    Corteza 管理员强制执行 TOTP 多因素认证。
     请立即配置。
   instructions: |
-    Corteza 使用基于时间的一次性密码 (TOTP) 作为双因素身份验证的底层技术之一。请使用下方列出的应用之一，输入密码或扫描二维码。
+    Corteza 使用基于时间的一次性密码（TOTP）作为双因素认证的一项底层技术之一。请使用下方列出的应用之一，输入密码或扫描二维码。
     <br />
     <br />
     这将为您的账户提供额外的安全保障。
@@ -18,8 +18,8 @@ template:
     title: "请输入身份验证器应用中的代码以完成配置："
     button: 提交
 alerts:
-  text-MFA-enabled: 已启用 TOTP 的双因素身份验证
-  text-MFA-disabled: 已停用 TOTP 的双因素身份验证
+  text-MFA-enabled: 已启用 TOTP 的双因素认证
+  text-MFA-disabled: 已停用 TOTP 的双因素认证
 errors:
   invalid-code-format: "无效的代码格式"
   invalid-code: "无效的验证码"

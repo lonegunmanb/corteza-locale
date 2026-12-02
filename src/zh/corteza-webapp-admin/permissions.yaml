@@ -3,90 +3,90 @@
 #  - inline permission table (admin interface only)
 #  - modal permission table (common perm. interface)
 ui:
-  save: 儲存變更
+  save: 保存更改
   cancel: 取消
-  set-for: 為{{target}}設定權限
-  loading: 正在載入權限
+  set-for: 为{{target}}设置权限
+  loading: 正在加载权限
   notification:
     save:
-      success: 權限已儲存
-      failed: 權限儲存失敗
+      success: 权限已保存
+      failed: 权限保存失败
   edit:
-    label: 用戶身分
-    description: 選取身分以設定權限
+    label: 用户角色
+    description: 选择角色以设置权限
   evaluate:
-    description: 評估已套用的權限
+    description: 评估已授予的权限
   add:
     label: 添加
-    title: 評估權限
-    save: 儲存並關閉
+    title: 评估权限
+    save: 保存并关闭
     role:
-      label: 身分
-      placeholder: 選取身分
+      label: 角色
+      placeholder: 选择角色
     user:
-      label: 用戶
-      placeholder: 查找或選取用戶
+      label: 用户
+      placeholder: 查找或选择用户
   tooltip:
     unknown-context:
-      user: 無法評估非特定資源下具情境身分之用戶的權限
-      role: 無法評估非特定資源下情境身分的權限
+      user: 无法评估非特定资源下具有上下文角色的用户的权限
+      role: 无法评估非特定资源下上下文角色的权限
   access:
-    allow: 允許
-    inherit: 接續
-    deny: 拒絕
+    allow: 允许
+    inherit: 继承
+    deny: 拒绝
 resources:
   compose:
     chart:
       operations:
         delete:
-          title: 刪除任一表格
+          title: 删除任一表格
         read:
-          title: 讀取任一表格
+          title: 读取任一表格
         update:
           title: 更新任一表格
     module:
       operations:
         delete:
-          title: 刪除任一模組
+          title: 删除任一模块
         read:
-          title: 讀取任一模組
+          title: 读取任一模块
         update:
-          title: 更新任一模組
+          title: 更新任一模块
     namespace:
       operations:
         chart.create:
-          title: 在任一 Namespace 中創建表格
+          title: 在任一 Namespace 中创建表格
         charts.search:
-          title: 列出並查找任一 Namespace 中的表格
+          title: 列出并查找任一 Namespace 中的表格
         delete:
-          title: 刪除任一 Namespace
+          title: 删除任一 Namespace
         manage:
           title: 管理任一 Namespace
         module.create:
-          title: 在任一 Namespace 中建立模組
+          title: 在任一 Namespace 中创建模块
         modules.search:
-          title: 列出並查找任一 Namespace 中的模組
+          title: 列出并查找任一 Namespace 中的模块
         page.create:
-          title: 在任一 Namespace 中創建頁面
+          title: 在任一 Namespace 中创建页面
         pages.search:
-          title: 列出並查找任一 Namespace 中的頁面
+          title: 列出并查找任一 Namespace 中的页面
         update:
           title: 更新任一 Namespace
         export:
-          title: 匯出任一 Namespace
+          title: 汇出任一 Namespace
     page:
       operations:
         delete:
-          title: 刪除任一頁面
+          title: 删除任一页面
         read:
-          title: 讀取任一頁面
+          title: 读取任一页面
         update:
-          title: 更新任一頁面
+          title: 更新任一页面
     page-layout:
       operations:
         delete:
-          title: 刪除任一頁面配置
+          title: 删除任一页面配置
         read:
-          title: 讀取任一頁面配置
+          title: 读取任一页面配置
         update:
-          title: 更新任一頁面配置
+          title: 更新任一页面配置
